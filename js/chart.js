@@ -8,21 +8,16 @@ Chart.register({
 
         chart.data.datasets.forEach((dataset, i) => {
 
-            const meta =
-                chart.getDatasetMeta(i);
+            const meta = chart.getDatasetMeta(i);
 
             meta.data.forEach((bar, index) => {
 
-                const value =
-                    dataset.data[index];
+                const value = dataset.data[index];
 
                 ctx.save();
 
                 ctx.fillStyle = 'white';
-
-                ctx.font =
-                    'bold 14px Arial';
-
+                ctx.font = 'bold 14px Arial';
                 ctx.textAlign = 'center';
 
                 ctx.fillText(
@@ -40,18 +35,40 @@ Chart.register({
     }
 
 });
+
+
 const ctx = document.getElementById('perdaChart');
 
 new Chart(ctx, {
+
     type: 'bar',
 
     data: {
-        labels: ['2022','2023','2024','2025','2026'],
+
+        labels: [
+            '2022',
+            '2023',
+            '2024',
+            '2025',
+            '2026'
+        ],
+
         datasets: [{
+
             label: 'Jumlah Perda',
-            data: [2,10,10,3,1],
+
+            data: [
+                2,
+                10,
+                10,
+                3,
+                1
+            ],
+
             backgroundColor: '#00B894'
+
         }]
+
     },
 
     options: {
@@ -65,8 +82,7 @@ new Chart(ctx, {
             },
 
             title: {
-                display: false,
-               
+                display: false
             }
 
         },
@@ -85,12 +101,15 @@ new Chart(ctx, {
 
             },
 
-           y: {
-               beginAtZero: true,
-               suggestedMax: 12,
+            y: {
+
+                beginAtZero: true,
+
+                suggestedMax: 12,
 
                 ticks: {
-                    color: 'white'
+                    color: 'white',
+                    stepSize: 2
                 },
 
                 grid: {
