@@ -46,10 +46,10 @@ new Chart(ctx, {
     type: 'bar',
 
     data: {
-        labels: ['2022','2023','2024','2025'],
+        labels: ['2022','2023','2024','2025','2026'],
         datasets: [{
             label: 'Jumlah Perda',
-            data: [2,10,10,3],
+            data: [2,10,10,3,1],
             backgroundColor: '#00B894'
         }]
     },
